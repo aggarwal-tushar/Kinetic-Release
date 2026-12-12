@@ -1,22 +1,23 @@
-﻿# Kinetik — Video Speed Controller
+﻿# Kinetik — Video Speed Controller for Chrome & Chromium
 
 **Current Version:** `v1.0.0` · **License:** All Rights Reserved
 
-A clean, lightweight, per-site independent video speed controller (`0.25×` – `4.00×`) for Chrome and Chromium-based browsers (including Comet).
+**Kinetik** is a lightweight, per-site independent HTML5 video and audio playback speed controller (`0.25×` – `4.00×` in `0.25×` increments) for Google Chrome, Comet, Edge, Brave, and Arc.
 
 ---
 
-## Key Features
-- **Independent Per-Site Speeds:** Every domain remembers its own playback speed (`0.25×` to `4.00×` in `0.25×` steps) without affecting other sites.
-- **Live Toolbar Speed Badge:** See the active site's playback speed directly on the extension icon.
+## Features
+- **Independent Per-Site Playback Speeds:** Every website remembers its own speed (`0.25×` to `4.00×`) without affecting other tabs.
+- **Customizable Keyboard Shortcuts:** Remap any shortcut right inside the compact popup settings view.
+- **Domain Exclusion List:** Disable Kinetik completely on specific sites (such as Google Meet or Zoom web calls).
+- **Live Toolbar Speed Badge:** Displays the active site's speed (or `OFF` when excluded) directly on the extension icon.
 - **Live Stream Guard:** Automatically keeps live streams at `1.00×`.
-- **Smooth HUD Feedback:** Minimal centered toast when adjusting speed or skipping with keyboard shortcuts — no persistent clutter over your video.
-- **Built-in Update Checker:** Check for new releases right from the popup footer.
-- **100% Local & Private:** All preferences stay in your browser (`chrome.storage.local`). Nothing is tracked or sent externally.
+- **Built-in Update Checker:** Click **Check for updates** in the popup to check `Kinetic-Release` for newer versions.
+- **100% Local & Private:** Preferences stay in your browser with zero tracking.
 
 ---
 
-## Keyboard Shortcuts
+## Default Keyboard Shortcuts
 
 | Shortcut | Action |
 | :--- | :--- |
@@ -27,19 +28,12 @@ A clean, lightweight, per-site independent video speed controller (`0.25×` – 
 
 ---
 
-## Download & Installation
-1. Go to the [**Latest Release (`v1.0.0`)**](https://github.com/aggarwal-tushar/Kinetik/releases/latest) and download **`Kinetik-v1.0.0.zip`**.
+## Download & Installation (`v1.0.0`)
+1. Go to the [**Latest Release (`v1.0.0`)**](https://github.com/aggarwal-tushar/Kinetic-Release/releases/latest) and download **`Kinetik-v1.0.0.zip`**.
 2. Extract the downloaded ZIP file.
 3. Open `chrome://extensions` (or `comet://extensions`) in your browser.
 4. Enable **Developer mode** (top right).
 5. Click **Load unpacked** and select the extracted `Kinetik` folder.
-
----
-
-## Browser Compatibility
-- Google Chrome (Manifest V3)
-- Comet Browser
-- Microsoft Edge, Brave, Arc, and other Chromium-based desktop browsers
 
 ---
 
