@@ -2,12 +2,12 @@
 
 **Current Version:** `v1.0.0` · **License:** All Rights Reserved
 
-**Kinetik** is a lightweight, per-site independent HTML5 video and audio playback speed controller (`0.25×` – `4.00×` in `0.25×` increments) for Google Chrome, Comet, Edge, Brave, and Arc.
+**Kinetik** is a lightweight, per-site independent HTML5 video and audio playback speed controller (`0.25×` – `8.00×` in `0.25×` increments) for Google Chrome, Comet, Edge, Brave, and Arc.
 
 ---
 
 ## Features
-- **Independent Per-Site Playback Speeds:** Every website remembers its own speed (`0.25×` to `4.00×`) without affecting other tabs.
+- **Independent Per-Site Playback Speeds:** Every website remembers its own speed (`0.25×` to `8.00×`) without affecting other tabs.
 - **Customizable Keyboard Shortcuts:** Remap any shortcut right inside the compact popup settings view.
 - **Domain Exclusion List:** Disable Kinetik completely on specific sites (such as Google Meet or Zoom web calls).
 - **Live Toolbar Speed Badge:** Displays the active site's speed (or `OFF` when excluded) directly on the extension icon.
@@ -21,7 +21,7 @@
 
 | Shortcut | Action |
 | :--- | :--- |
-| `S` / `D` | Decrease / increase speed by `0.25×` (`0.25×` – `4.00×`) |
+| `S` / `D` | Decrease / increase speed by `0.25×` (`0.25×` – `8.00×`) |
 | `J` / `L` | Rewind / advance `10s` (accumulates on repeated taps/holds) |
 | `R` | Toggle between `1.00×` and your last non-`1×` speed |
 | `B` | Hold for temporary `2.00×` boost |
